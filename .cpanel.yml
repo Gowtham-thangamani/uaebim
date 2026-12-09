@@ -1,12 +1,13 @@
 ---
-# cPanel Git Version Control deploy for uaebim.com (GoDaddy server 148.72.0.180).
-# Use: cPanel -> Git Version Control -> uaebim -> Pull or Deploy ->
-#      "Update from Remote" then "Deploy HEAD Commit".
-# Copies the repo over the live site folder. NO --delete: files that exist only on
-# the server (uploads, server settings) are never removed. Server-specific files
-# (.htaccess, any config.php) and non-web folders (db seeds, docs) are never copied.
+# cPanel Git Version Control deploy for uaebim.com (GoDaddy server 148.72.0.180, cPanel user ltqzrzb20whk).
+# Use: Git Version Control -> uaebim -> Manage -> Pull or Deploy ->
+#      "Update from Remote", then "Deploy HEAD Commit".
+# Copies the repo over the live site folder. NEVER deletes anything on the server.
+# Never copied: .git, this file, .htaccess, any config.php, db/, docs/, uploads/, *.md.
+# Absolute paths on purpose (each task runs in its own shell; $HOME is not reliable).
+# Uses rsync when the server has it, otherwise an equivalent tar copy.
 deployment:
   tasks:
-    - /bin/echo "[deploy] HOME=$HOME  repo=$HOME/repositories/uaebim  site=$HOME/public_html/uaebim.com"
-    - if [ -d "$HOME/repositories/uaebim" ] && [ -d "$HOME/public_html/uaebim.com" ]; then /usr/bin/rsync -a --itemize-changes --exclude='.git' --exclude='.git*' --exclude='.cpanel.yml' --exclude='.htaccess' --exclude='config.php' --exclude='db/' --exclude='docs/' --exclude='uploads/' --exclude='*.md' --exclude='.vscode/' --exclude='.claude/' --exclude='.playwright-mcp/' "$HOME/repositories/uaebim/" "$HOME/public_html/uaebim.com/"; else /bin/echo "[deploy] ABORTED: repo or site folder not found"; fi
-    - /bin/echo "[deploy] done"
+    - /bin/echo "[deploy] /home/ltqzrzb20whk/repositories/uaebim -> /home/ltqzrzb20whk/public_html/uaebim.com"
+    - if [ ! -d "/home/ltqzrzb20whk/repositories/uaebim" ] || [ ! -d "/home/ltqzrzb20whk/public_html/uaebim.com" ]; then /bin/echo "[deploy] ABORTED - folder missing"; elif [ -x /usr/bin/rsync ]; then /usr/bin/rsync -rlptv --exclude='.git' --exclude='.gitignore' --exclude='.gitattributes' --exclude='.cpanel.yml' --exclude='.htaccess' --exclude='config.php' --exclude='db' --exclude='docs' --exclude='uploads' --exclude='*.md' --exclude='.vscode' --exclude='.claude' --exclude='.playwright-mcp' "/home/ltqzrzb20whk/repositories/uaebim/" "/home/ltqzrzb20whk/public_html/uaebim.com/" && /bin/echo "[deploy] rsync OK"; else cd "/home/ltqzrzb20whk/repositories/uaebim" && /bin/tar -cf - --exclude='.git' --exclude='.gitignore' --exclude='.gitattributes' --exclude='.cpanel.yml' --exclude='.htaccess' --exclude='config.php' --exclude='db' --exclude='docs' --exclude='uploads' --exclude='*.md' --exclude='.vscode' --exclude='.claude' --exclude='.playwright-mcp' . | ( cd "/home/ltqzrzb20whk/public_html/uaebim.com" && /bin/tar -xvf - ) && /bin/echo "[deploy] tar copy OK"; fi
+    - /bin/echo "[deploy] finished"
