@@ -20,7 +20,7 @@
     </url>
     <url>
         <loc>https://www.uaebim.com/blog.html</loc>
-        <lastmod>2026-12-02</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -95,6 +95,12 @@
         <lastmod>2026-06-08</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.uaebim.com/blog/dubai-bim-mandate-2026-circular-9-1-3.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.uaebim.com/blog/top-25-bim-firms-uae-december-2026.html</loc>
