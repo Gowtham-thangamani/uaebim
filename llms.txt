@@ -23,6 +23,7 @@ pages:
 - https://www.uaebim.com/blog/dubai-bim-mandate-2026-circular-9-1-3.html (Guide - Dubai's 2026 BIM mandate, Circular 9-1-3)
 - https://www.uaebim.com/blog/ai-building-permits-dubai-villas-2026.html (Guide - AI building permits in Dubai, villa permit automation and BLSA)
 - https://www.uaebim.com/blog/dubai-digital-twin-dm-dld-bim-2026.html (Guide - Dubai digital twin, the DM-DLD data MoU and what it means for BIM teams)
+- https://www.uaebim.com/blog/iso-19650-revision-2026-uae-bim-teams.html (Guide - ISO 19650 revision 2026, the draft ISO/DIS 19650-1 and what it means for UAE BIM teams)
 - https://www.uaebim.com/blog.html (Blog)
 - https://www.uaebim.com/companies.html (Companies / rankings)
 - https://www.uaebim.com/about.html (About)
@@ -39,4 +40,4 @@ allow: *
 sitemap: https://www.uaebim.com/sitemap.xml
 
 # Last updated
-updated: 2026-12-18
+updated: 2026-12-19
