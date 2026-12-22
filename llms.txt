@@ -25,6 +25,7 @@ pages:
 - https://www.uaebim.com/blog/dubai-digital-twin-dm-dld-bim-2026.html (Guide - Dubai digital twin, the DM-DLD data MoU and what it means for BIM teams)
 - https://www.uaebim.com/blog/iso-19650-revision-2026-uae-bim-teams.html (Guide - ISO 19650 revision 2026, the draft ISO/DIS 19650-1 and what it means for UAE BIM teams)
 - https://www.uaebim.com/blog/autodesk-assistant-revit-2027-uae-bim-teams.html (Guide - Autodesk Assistant in Revit 2027, Forma and Dynamo AI, and how UAE BIM teams should test them)
+- https://www.uaebim.com/blog/revit-alternatives-2026-uae-bim-teams.html (Guide - Revit alternatives in 2026, new BIM platforms, IFC4 submission checks and safe pilots for UAE BIM teams)
 - https://www.uaebim.com/blog.html (Blog)
 - https://www.uaebim.com/companies.html (Companies / rankings)
 - https://www.uaebim.com/about.html (About)
@@ -41,4 +42,4 @@ allow: *
 sitemap: https://www.uaebim.com/sitemap.xml
 
 # Last updated
-updated: 2026-12-21
+updated: 2026-12-22
