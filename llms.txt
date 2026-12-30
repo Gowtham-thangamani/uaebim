@@ -31,6 +31,7 @@ pages:
 - https://www.uaebim.com/blog/scan-to-bim-gaussian-splatting-uae.html (Guide - scan to BIM in 2027, Gaussian splatting vs laser scanning, and how UAE BIM teams should capture existing buildings)
 - https://www.uaebim.com/blog/dfma-bim-off-site-construction-uae.html (Guide - DfMA BIM in the UAE, Dubai's 70-70 off-site construction target, robots moving into factories, and how BIM teams should model for modules, pods and precast)
 - https://www.uaebim.com/blog/ai-construction-site-monitoring-abu-dhabi.html (Guide - AI construction site monitoring in Abu Dhabi, DMT's VISTA system from 2027, how it compares sites with BIM and a digital twin, and what records BIM teams must keep current)
+- https://www.uaebim.com/blog/common-data-environment-cde-uae.html (Guide - common data environment (CDE) in the UAE, the four ISO 19650 states, why CDEs are becoming open connected platforms in 2027, and how UAE BIM teams should set one up)
 - https://www.uaebim.com/blog/best-bim-services-dubai-2026.html (City guide - Top BIM consultants in Dubai, 2027 guide, with Dubai BIM permit rules)
 - https://www.uaebim.com/blog/bim-consultancy-abu-dhabi-2026.html (City guide - Top BIM consultants in Abu Dhabi, 2027 guide, with Abu Dhabi BIM guidelines)
 - https://www.uaebim.com/blog/bim-engineering-sharjah-2026.html (City guide - Top BIM consultants in Sharjah, 2027 guide, with Sharjah requirements)
