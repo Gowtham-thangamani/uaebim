@@ -28,6 +28,7 @@ pages:
 - https://www.uaebim.com/blog/revit-alternatives-2026-uae-bim-teams.html (Guide - Revit alternatives in 2026, new BIM platforms, IFC4 submission checks and safe pilots for UAE BIM teams)
 - https://www.uaebim.com/blog/mep-design-automation-uae-bim-teams.html (Guide - MEP design automation in 2026, AI tools for electrical, HVAC and plumbing design, and how UAE BIM teams should test them)
 - https://www.uaebim.com/blog/infrastructure-digital-twin-uae-roads.html (Guide - infrastructure digital twins in the UAE, the federal roads Digital Twin Platform and the asset data BIM teams should hand over)
+- https://www.uaebim.com/blog/scan-to-bim-gaussian-splatting-uae.html (Guide - scan to BIM in 2027, Gaussian splatting vs laser scanning, and how UAE BIM teams should capture existing buildings)
 - https://www.uaebim.com/blog/best-bim-services-dubai-2026.html (City guide - Top BIM consultants in Dubai, 2027 guide, with Dubai BIM permit rules)
 - https://www.uaebim.com/blog/bim-consultancy-abu-dhabi-2026.html (City guide - Top BIM consultants in Abu Dhabi, 2027 guide, with Abu Dhabi BIM guidelines)
 - https://www.uaebim.com/blog/bim-engineering-sharjah-2026.html (City guide - Top BIM consultants in Sharjah, 2027 guide, with Sharjah requirements)
